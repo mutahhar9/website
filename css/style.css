@@ -127,3 +127,7 @@ blockquote { margin: 1.5rem 0; padding: 1.1rem 1.4rem; border-left: 4px solid va
 .btn.get-quote { background: linear-gradient(135deg, #1a9be6 0%, #1d2fb0 100%); border: none; padding: 12px 26px; box-shadow: 0 10px 22px rgba(29,47,176,.28); white-space: nowrap; }
 .btn.get-quote:hover { box-shadow: 0 14px 28px rgba(29,47,176,.38); background: linear-gradient(135deg, #1a9be6 0%, #1d2fb0 100%); }
 @media (max-width: 760px) { .site-nav { flex: none; } .btn.get-quote { display: none; } }
+
+.svc-icon { width: 44px; height: 44px; color: var(--blue); background: var(--bg-alt); border-radius: 12px; padding: 10px; margin-bottom: 14px; }
+.service { display: flex; flex-direction: column; }
+.service p { flex: 1; }
