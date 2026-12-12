@@ -115,5 +115,15 @@ blockquote { margin: 1.5rem 0; padding: 1.1rem 1.4rem; border-left: 4px solid va
   .hero { padding: 64px 0; }
 }
 
-.card-img { width: 100%; height: 170px; object-fit: cover; border-radius: 12px; margin-bottom: 14px; }
-.thumb { width: 100%; height: 180px; object-fit: cover; border-radius: 12px; margin-bottom: 14px; }
+.card-img { width: 100%; height: auto; border-radius: 12px; margin-bottom: 14px; }
+.thumb { width: 100%; height: auto; border-radius: 12px; margin-bottom: 14px; background: #f1f5ff; }
+
+/* Top bar: logo left, links centered, gradient quote button */
+.nav-wrap { gap: 24px; }
+.site-nav { flex: 1; justify-content: center; gap: 34px; }
+.site-nav a { color: #111827; font-weight: 500; font-size: 1rem; padding: 6px 0; border-bottom: 2px solid transparent; }
+.site-nav a:hover { color: var(--blue); text-decoration: none; }
+.site-nav a.active { color: var(--blue); border-bottom-color: var(--blue); }
+.btn.get-quote { background: linear-gradient(135deg, #1a9be6 0%, #1d2fb0 100%); border: none; padding: 12px 26px; box-shadow: 0 10px 22px rgba(29,47,176,.28); white-space: nowrap; }
+.btn.get-quote:hover { box-shadow: 0 14px 28px rgba(29,47,176,.38); background: linear-gradient(135deg, #1a9be6 0%, #1d2fb0 100%); }
+@media (max-width: 760px) { .site-nav { flex: none; } .btn.get-quote { display: none; } }
