@@ -155,3 +155,6 @@ blockquote { margin: 1.5rem 0; padding: 1.1rem 1.4rem; border-left: 4px solid va
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 2.25rem; align-items: start; }
 .split-col img { width: 100%; height: auto; border-radius: 12px; margin-top: 14px; border: 1px solid var(--border); }
 @media (max-width: 760px) { .split { grid-template-columns: 1fr; } }
+
+.example { color: var(--ink); }
+.example-badge { background: #eef3ff; color: var(--blue); border-color: #c9d8ff; }
