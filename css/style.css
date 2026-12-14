@@ -151,3 +151,7 @@ blockquote { margin: 1.5rem 0; padding: 1.1rem 1.4rem; border-left: 4px solid va
 .example img { width: 100%; height: auto; border-radius: 12px; margin-bottom: 12px; }
 .examples { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
 .disclaimer { margin-top: 2.5rem; background: #fff; border-style: dashed; }
+
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 2.25rem; align-items: start; }
+.split-col img { width: 100%; height: auto; border-radius: 12px; margin-top: 14px; border: 1px solid var(--border); }
+@media (max-width: 760px) { .split { grid-template-columns: 1fr; } }
