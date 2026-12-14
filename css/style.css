@@ -131,3 +131,19 @@ blockquote { margin: 1.5rem 0; padding: 1.1rem 1.4rem; border-left: 4px solid va
 .svc-icon { width: 44px; height: 44px; color: var(--blue); background: var(--bg-alt); border-radius: 12px; padding: 10px; margin-bottom: 14px; }
 .service { display: flex; flex-direction: column; }
 .service p { flex: 1; }
+
+/* The Ad Laboratory */
+.lab-teaser { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+.lab-teaser img, .lab-img { border-radius: var(--radius); border: 1px solid var(--border); }
+.lab-img { margin-top: 2rem; max-width: 760px; width: 100%; }
+.status { display: inline-block; background: #fff7e6; color: #8a5a00; border: 1px solid #f1d59b; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; margin: .75rem 0 1.5rem; }
+.pending { color: var(--muted); font-style: italic; }
+.grid.two { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.principle { margin-top: 2rem; background: var(--bg-alt); }
+.showdown img { width: 100%; height: auto; border-radius: 12px; margin-bottom: 12px; }
+.ph { height: 200px; border-radius: 12px; margin-bottom: 12px; background: linear-gradient(135deg, #dbe6ff, #eef3ff); display: flex; align-items: center; justify-content: center; color: var(--blue); font-weight: 700; text-align: center; padding: 12px; }
+.showdown-q { margin-top: 2rem; color: var(--ink); font-size: 1.05rem; }
+.topic-h { margin-top: 2rem; color: var(--blue); }
+.topics { list-style: none; }
+.topics li { padding: 8px 0; border-bottom: 1px dashed var(--border); color: var(--muted); }
+@media (max-width: 760px) { .lab-teaser { grid-template-columns: 1fr; } }
