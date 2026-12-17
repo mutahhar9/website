@@ -162,3 +162,8 @@ blockquote { margin: 1.5rem 0; padding: 1.1rem 1.4rem; border-left: 4px solid va
 /* Header: logo pushed to the left edge, quote button to the right edge */
 .site-header .nav-wrap { width: min(100% - 32px, 1500px); }
 .site-header .logo img { height: 52px; }
+
+.lab-cta-wrap { padding-top: 0; }
+.lab-cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; background: var(--bg-alt); }
+.lab-cta h2 { margin-bottom: .4rem; }
+.lab-cta p { color: var(--muted); max-width: 620px; }
