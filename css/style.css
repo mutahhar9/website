@@ -167,3 +167,8 @@ blockquote { margin: 1.5rem 0; padding: 1.1rem 1.4rem; border-left: 4px solid va
 .lab-cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; background: var(--bg-alt); }
 .lab-cta h2 { margin-bottom: .4rem; }
 .lab-cta p { color: var(--muted); max-width: 620px; }
+
+.exp-card { display: block; color: var(--ink); }
+.exp-card:hover { text-decoration: none; }
+.exp-card h3 { margin-bottom: .75rem; }
+.exp-card img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border); }
